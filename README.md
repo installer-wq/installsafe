@@ -1,0 +1,2 @@
+# installsafe
+For test purposes
